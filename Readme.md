@@ -136,6 +136,8 @@ This verifies saved evidence consistency, not live API behavior or security effe
 🇮🇳 **Former Government of India / Ordnance Factories professional**
 
 **Narendra Nandyala**  
+[GMC Ambernath | Government Medical College Ambernath](https://images.openai.com/static-rsc-4/ZdVwGmOoBaPXEub0ZgLNbB6iLiMuv-NvXBIRg4JlPQ9WlFNgfYW4EW6yjGMA5HJguTxhDLuzMCYOmhvWxENzFoNRiRlHFNmm6vr1CTIBs2saxo703xyhXRaugeNgMApaaf43PE8ScsJXTeAI0AF-d9YBJNxMa7yYwag6bwJ8tzs?purpose=inline)
+[Indian Ordnance Factories Service, Patriot Ordnance Factory, nitride, Tool Steel, heat Treating, tomahawk, axe, airsoft, trigger, rifle | Anyrgb](https://images.openai.com/static-rsc-4/hDqRg0U15a-dAR4w4Uxq3ScU5IajI3SW9LFUVTCiKQFW5ylN0FVDcztN3bcqtANGm9gN5qPS3qAVtpBkz9KoLH3pFp1QiMhK5ASx4lKIZW06-ckxx9ZfjhfIdu7sqwy3pqtq6lWf11F2UsYAS8BDfIG8O-gAkiYG2jZSz7WNUMs?purpose=inline)
 Former designation: Jr Works Manager (Group-B Gazetted, Ministry of Defence, Govt of India)  
 Pursuing MCA (Cyber Security), SRM-IST, Chennai  
 [Professional portfolio](https://naren-profile2027.netlify.app/)
